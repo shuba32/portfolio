@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subhashini Portfolio</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:black;
+      color:white;
+    }
+
+    .container{
+      width:100%;
+      min-height:100vh;
+      padding:40px 10%;
+    }
+
+    /* Navbar */
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:80px;
+    }
+
+    nav h1{
+      color:#e01de0;
+      font-size:32px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:30px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    nav ul li a:hover{
+      color:#d946ef;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:40px;
+    }
+
+    .hero-text{
+      flex:1;
+    }
+
+    .hero-text h3{
+      color:#d946ef;
+      margin-bottom:10px;
+      font-size:22px;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero-text span{
+      color:#d946ef;
+    }
+
+    .hero-text p{
+      color:#bdbdbd;
+      line-height:1.8;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#d946ef;
+      color:black;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 20px #d946ef;
+    }
+
+    /* Image */
+
+    .hero-image{
+      flex:1;
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:320px;
+      height:320px;
+      border-radius:50%;
+      border:5px solid white;
+      object-fit:cover;
+      box-shadow:0 0 40px #d946ef;
+    }
+
+    /* Titles */
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-top:100px;
+      margin-bottom:50px;
+      color:#d946ef;
+    }
+
+    /* Cards */
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#0f172a;
+      padding:30px;
+      border-radius:20px;
+      border:1px solid #1e293b;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 20px #d946ef;
+    }
+
+    .card h2{
+      color:#d946ef;
+      margin-bottom:15px;
+    }
+
+    .card p{
+      color:#cbd5e1;
+      line-height:1.7;
+    }
+
+    /* Skills */
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+      justify-content:center;
+      margin-top:20px;
+    }
+
+    .skill{
+      padding:12px 25px;
+      background:#0f172a;
+      border:1px solid #d946ef;
+      border-radius:30px;
+      color:#d946ef;
+      transition:0.3s;
+    }
+
+    .skill:hover{
+      background:#d946ef;
+      color:black;
+    }
+
+    /* Contact Links */
+
+    .card a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .card a:hover{
+      color:#d946ef;
+    }
+
+    /* Footer */
+
+    footer{
+      text-align:center;
+      margin-top:80px;
+      padding-bottom:30px;
+      color:#94a3b8;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:42px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:20px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <h1>Portfolio</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+
+      <h3>Hello, I'm</h3>
+
+      <h1>Danduprolu Subhashini</h1>
+
+      <h1>
+        <span>Data Analyst</span>
+      </h1>
+
+      <p>
+        Passionate Data Analytics student skilled in Power BI,
+        Excel, SQL and Python. I create interactive dashboards,
+        analyze business data and build modern responsive websites.
+      </p>
+
+      <!-- Resume Button -->
+
+      <a href="resume.pdf" class="btn" target="_blank">
+        Download Resume
+      </a>
+
+    </div>
+
+    <!-- Profile Image -->
+
+    <div class="hero-image">
+
+      <img src="profile.jpg" alt="profile">
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+
+  <h1 class="section-title" id="about">About Me</h1>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <h2>Data Analytics</h2>
+
+      <p>
+        Skilled in analyzing datasets, creating reports and visualizing
+        business insights using Power BI and Excel.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Power BI Dashboards</h2>
+
+      <p>
+        Created interactive dashboards with charts, KPIs and business
+        reports for better decision making.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Frontend Developer</h2>
+
+      <p>
+        Building responsive websites using HTML, CSS and JavaScript
+        with modern UI designs.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- Skills -->
+
+  <h1 class="section-title" id="skills">Skills</h1>
+
+  <div class="skills">
+
+    <div class="skill">Power BI</div>
+    <div class="skill">Excel</div>
+    <div class="skill">SQL</div>
+    <div class="skill">Python</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Django</div>
+
+  </div>
+
+  <!-- Projects -->
+
+  <h1 class="section-title" id="projects">Projects</h1>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <h2>Sales Dashboard</h2>
+
+      <p>
+        Built an interactive Power BI sales dashboard to track
+        revenue, profit and monthly performance.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Customer Analysis</h2>
+
+      <p>
+        Analyzed customer purchasing behavior using Excel and SQL
+        for business insights.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Fashion Hub Website</h2>
+
+      <p>
+        Designed and developed a modern fashion ecommerce website
+        with responsive design.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- Contact -->
+
+  <h1 class="section-title" id="contact">Contact</h1>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <h2>Email</h2>
+
+      <p>
+        <a href="mailto:danduprolusubhashini@gmail.com">
+          danduprolusubhashini@gmail.com
+        </a>
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>LinkedIn</h2>
+
+      <p>
+        <a href="https://www.linkedin.com/in/subhashini-danduprolu" target="_blank">
+          https://www.linkedin.com/in/subhashini-danduprolu
+        </a>
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>GitHub</h2>
+
+      <p>
+        <a href="https://github.com/shuba32" target="_blank">
+          https://github.com/shuba32
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+
+  <footer>
+
+    © 2026 Subhashini | Data Analytics Portfolio
+
+  </footer>
+
+</div>
+
+</body>
+</html>
